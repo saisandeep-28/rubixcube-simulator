@@ -1,0 +1,32 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Rubik's Cube 3D Simulator",
+            "type": "shell",
+            "command": ".\\build.bat",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"],
+            "detail": "Compile Rubik's Cube Simulator with Raylib 3D"
+        },
+        {
+            "label": "Run 3D Simulator",
+            "type": "shell",
+            "command": ".\\build\\rubiks_cube.exe",
+            "dependsOn": "Build Rubik's Cube 3D Simulator",
+            "problemMatcher": [],
+            "detail": "Launch the 3D Raylib interactive Rubik's Cube window"
+        },
+        {
+            "label": "Run Console CLI Mode",
+            "type": "shell",
+            "command": ".\\build\\rubiks_cube.exe --cli",
+            "dependsOn": "Build Rubik's Cube 3D Simulator",
+            "problemMatcher": [],
+            "detail": "Launch the 2D terminal Rubik's Cube simulator"
+        }
+    ]
+}

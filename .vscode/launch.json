@@ -1,0 +1,33 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Launch Rubik's Cube 3D Simulator",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/rubiks_cube.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "environment": [],
+            "externalConsole": true,
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:/w64devkit/bin/gdb.exe",
+            "preLaunchTask": "Build Rubik's Cube 3D Simulator"
+        },
+        {
+            "name": "Launch Console CLI Mode",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/rubiks_cube.exe",
+            "args": ["--cli"],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "environment": [],
+            "externalConsole": true,
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:/w64devkit/bin/gdb.exe",
+            "preLaunchTask": "Build Rubik's Cube 3D Simulator"
+        }
+    ]
+}
